@@ -43,7 +43,6 @@ dokumentiert werden.
 
 - index.html: zweisprachige Startseite (DE/EN)
 - impressum.html, datenschutz.html: Rechtsseiten
-- apps-privacy/: Datenschutzinformationen für Saveroq-Apps
 - api/: Kontaktformular-Backend und Tests
 - deploy/: nginx, Dockerfile, Compose und Env-Vorlage
 - scripts/cache-buster.py: Asset-Versionen

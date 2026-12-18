@@ -49,7 +49,6 @@ Brevo-Relay an die zentrale Kontaktadresse zustellt.
 ├── index.html            Startseite mit statischen Kerninhalten
 ├── impressum.html        Anbieterkennzeichnung und W-IdNr.
 ├── datenschutz.html      Datenschutzhinweise zum realen Betrieb
-├── apps-privacy/         Datenschutzinformationen der Saveroq-Apps
 ├── css/
 │   └── styles.css        Gesamtes Design, in nummerierte Abschnitte gegliedert
 ├── api/                  Kontakt-Endpunkt (FastAPI) + Tests

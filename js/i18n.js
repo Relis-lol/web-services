@@ -108,7 +108,6 @@ const I18N = (function () {
     'footer.legalTitle': 'Legal',
     'footer.imprint': 'Legal notice',
     'footer.privacy': 'Privacy',
-    'footer.appsPrivacy': 'Apps privacy',
     'legal.back': 'Back to the homepage',
     'imprint.title': 'Imprint',
     'imprint.meta': 'Imprint — Saveroq Studio',
